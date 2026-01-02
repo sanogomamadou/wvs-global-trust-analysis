@@ -1,0 +1,4 @@
+etape,lignes,colonnes,pays_uniques
+Données originales,443488,1046,N/A
+Après filtrage ≥2017,443488,13,108
+Après nettoyage,97220,13,66

@@ -1,0 +1,16 @@
+================================================================================
+RÉSULTATS DE L'ANALYSE DE MÉDIATION (Baron & Kenny)
+================================================================================
+
+Modèle : Age (X) -> Justice (M) -> Confiance Générale (Y)
+Contrôle : Revenu
+
+1. Effet Total (c) : -0.0987 (p=0.0000)
+2. Effet X->M (a)  : -0.0297 (p=0.0000)
+3. Effet M->Y (b)  : 0.1494 (p=0.0000)
+4. Effet Direct (c'): -0.0942 (p=0.0000)
+
+Effet Indirect (a*b) : -0.0044
+% Médiatisé : 4.5%
+
+CONCLUSION : Pas de médiation significative détectée.

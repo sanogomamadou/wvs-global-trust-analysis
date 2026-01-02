@@ -1,0 +1,5 @@
+,trust_general_mean,trust_general_mean,trust_general_mean,trust_general_mean,trust_general_mean
+,count,mean,std,min,max
+trust_category,,,,,
+Basse,4,1.4,0.047,1.346,1.46
+Moyenne,62,1.802,0.123,1.505,1.979

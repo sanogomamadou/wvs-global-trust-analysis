@@ -1,0 +1,6 @@
+Section,Résultat,Détails
+Données de base,66 pays analysés,66 pays avec données de confiance générale
+Corrélations,7 corrélations calculées,Corrélation moyenne (absolue) : 0.300
+Régression,7 régressions effectuées,R² moyen : 0.122
+Groupes,2 groupes de confiance,Test ANOVA significatif pour 0 secteurs
+Différences,3 différences sectorielles analysées,3 différences significatives

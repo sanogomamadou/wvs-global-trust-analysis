@@ -1,0 +1,40 @@
+================================================================================
+INTERPRÉTATION DES CLUSTERS DE CONFIANCE
+================================================================================
+
+Nombre de pays analysés : 65
+Nombre optimal de clusters identifié : 3
+
+CLUSTER 0 (13 pays)
+----------------------------------------
+Profil moyen :
+  • trust_general_mean             : 1.84 (+3.7% vs moyenne globale)
+  • Confidence_justicesystem_mean  : 2.16 (-12.1% vs moyenne globale)
+  • banques_mean                   : 1.93 (-21.4% vs moyenne globale)
+  • education_mean                 : 2.55 (-28.3% vs moyenne globale)
+  • presse_mean                    : 2.38 (-12.3% vs moyenne globale)
+
+Pays membres : Myanmar (104), Ethiopia (231), India (356), Indonesia (360), Kenya (404), Malaysia (458), Bangladesh (50), Nigeria (566), Pakistan (586), Philippines (608)... et 3 autres
+
+CLUSTER 1 (22 pays)
+----------------------------------------
+Profil moyen :
+  • trust_general_mean             : 1.61 (-9.2% vs moyenne globale)
+  • Confidence_justicesystem_mean  : 2.15 (-12.4% vs moyenne globale)
+  • banques_mean                   : 2.38 (-2.9% vs moyenne globale)
+  • education_mean                 : 4.19 (+17.7% vs moyenne globale)
+  • presse_mean                    : 2.62 (-3.5% vs moyenne globale)
+
+Pays membres : Canada (124), China (156), Taiwan, Province of China (158), Czechia (203), Germany (276), Hong Kong (344), Australia (36), Iran, Islamic Republic of (364), Japan (392), Kazakhstan (398)... et 12 autres
+
+CLUSTER 2 (30 pays)
+----------------------------------------
+Profil moyen :
+  • trust_general_mean             : 1.87 (+5.2% vs moyenne globale)
+  • Confidence_justicesystem_mean  : 2.81 (+14.3% vs moyenne globale)
+  • banques_mean                   : 2.73 (+11.4% vs moyenne globale)
+  • education_mean                 : 3.53 (-0.7% vs moyenne globale)
+  • presse_mean                    : 2.93 (+7.9% vs moyenne globale)
+
+Pays membres : Chile (152), Colombia (170), Cyprus (196), Andorra (20), Ecuador (218), Greece (300), Argentina (32), Guatemala (320), Iraq (368), Kyrgyzstan (417)... et 20 autres
+

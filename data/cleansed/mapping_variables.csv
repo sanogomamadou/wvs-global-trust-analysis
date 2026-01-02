@@ -1,0 +1,15 @@
+variable_lisible,colonne_wvs
+confiance_generale,A165
+Confidence_justicesystem,E069_17
+confiance_banques,E069_41
+confiance_education,E069_54
+confiance_presse,E069_04
+science_technologie,E217
+sexe,X001
+age,X003
+education,X025A_01
+revenu,X047_WVS
+pays,S003
+annee,S020
+vague,S002VS
+code_pays,COUNTRY_ALPHA

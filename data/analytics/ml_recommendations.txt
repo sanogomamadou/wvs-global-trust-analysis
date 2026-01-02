@@ -1,0 +1,17 @@
+================================================================================
+RECOMMANDATIONS BASÉES SUR LE MACHINE LEARNING
+================================================================================
+
+Meilleur modèle : Gradient Boosting (R2 = 0.088)
+
+FACTEURS CLÉS D'INFLUENCE :
+• education : Impact majeur sur la confiance générale.
+• Confidence_justicesystem : Impact majeur sur la confiance générale.
+• age : Impact majeur sur la confiance générale.
+• revenu : Impact majeur sur la confiance générale.
+• confiance_presse : Impact majeur sur la confiance générale.
+
+INTERVENTIONS SUGGÉRÉES :
+1. Prioriser les réformes dans les secteurs identifiés ci-dessus.
+2. Utiliser ce modèle pour simuler l'impact de politiques publiques.
+   (Ex: Si on augmente la confiance en justice de 1 point, de combien monte la confiance générale ?)

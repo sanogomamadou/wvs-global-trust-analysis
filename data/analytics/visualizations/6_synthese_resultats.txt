@@ -1,0 +1,45 @@
+#WVS/da
+================================================================================
+RAPPORT DE SYNTHÈSE - ANALYSE WVS
+================================================================================
+
+1. DONNÉES DE BASE
+----------------------------------------
+• Nombre de pays analysés : 66
+• Pays avec confiance basse : 4
+• Pays avec confiance moyenne : 62
+
+2. CORRÉLATIONS PRINCIPALES
+----------------------------------------
+Corrélations positives les plus fortes :
+• Confidence Justicesystem : r = 0.422
+• Presse : r = 0.181
+• Banques : r = 0.121
+
+Corrélations négatives les plus fortes :
+• Age : r = -0.553
+• Education : r = -0.457
+• Revenu : r = -0.332
+
+3. DIFFÉRENCES SECTORIELLES
+----------------------------------------
+• Banques : +0.669 (supérieure à la confiance générale)
+• Education : +1.766 (supérieure à la confiance générale)
+• Presse : +0.949 (supérieure à la confiance générale)
+
+4. VISUALISATIONS GÉNÉRÉES
+----------------------------------------
+1. 1_correlation_heatmap.png
+2. 2_scatter_plots_sectors.png
+3. 3_correlation_barchart.png
+4. 4_boxplots_by_category.png
+5. 5_sectoral_differences.png
+
+5. RECOMMANDATIONS
+----------------------------------------
+• Les secteurs avec une forte corrélation positive peuvent bénéficier
+  d'initiatives qui renforcent la confiance générale.
+• Les secteurs avec une faible corrélation nécessitent des approches
+  spécifiques et ciblées.
+• Les pays avec une confiance générale élevée sont des terrains
+  propices pour l'introduction de nouvelles institutions.
